@@ -14,7 +14,7 @@ A challenge occurs on data-based learning model:
 * inaccurate during operation
 
 We define this occasion as data leakage, and categorizes into
-1. [Leaky Predictors](Leaky-Validation-Strategies)
-2. Leaky Validation Strategies
+1. [Leaky Predictors](Leaky-Predictors)
+2. [Leaky Validation Strategies](Leaky-Validation-Strategies)
 
 
