@@ -8,6 +8,15 @@ More specifically, ML is a computerized systems/models that are able to perform 
 1. to predict an outcome in a new situation
 2. to understand and explain how a prediction is derived
 
+### Data leakage on data-based ML models
+Challenge on data-based learning model:
+1. accurate during training, but
+2. inaccurate during operation
+
+
+Types of leakage:
+1. Leaky Predictors (features)
+2. Leaky Validation Strategies
 
 
 ### What is Expert Systems?
@@ -22,12 +31,3 @@ More specifically, ML is a computerized systems/models that are able to perform 
 3. Motivation: design systems that learn in perpetuity, i.e. analogy to an apprentice.
 
 
-### Work with Machine Learning 
-Challenge on data-based learning model:
-1. accurate during training, but
-2. inaccurate during operation
-
-
-Types of leakage:
-1. Leaky Predictors (features)
-2. Leaky Validation Strategies
