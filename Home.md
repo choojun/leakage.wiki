@@ -17,4 +17,6 @@ We define this occasion as data leakage, and categorizes into
 1. [Leaky Predictors](Leaky-Predictors)
 2. [Leaky Validation Strategies](Leaky-Validation-Strategies)
 
+![](https://3qeqpr26caki16dnhd19sv6by6v-wpengine.netdna-ssl.com/wp-content/uploads/2016/07/Data-Leakage-in-Machine-Learning.jpg)
 
+Photo by [DaveBleasdale](https://www.flickr.com/photos/sidelong/20147524535/), some rights reserved.
