@@ -17,10 +17,10 @@ Upon completion of this exercise, you will be able
 
 
 ### Step 1: Locating a data set in WEKA
-1. In the WEKA Explorer, locate the data set file, i.e. [creditCardData.csv](https://raw.githubusercontent.com/choojun/2018workshop_mlkl/master/arff/creditCardData.csv), using the **Open file...** in the **Preprocess** tab. 
+1. In the WEKA Explorer, locate the data set file, i.e. [creditCardData.csv](https://raw.githubusercontent.com/choojun/leakage/master/webimages/creditCardData.csv), using the **Open file...** in the **Preprocess** tab. 
 ![](https://github.com/choojun/2018workshop_mlkl/blob/master/webimages/1_creditcard_data.png)
 Suppose that we should see the statistical information of dataset as follows.
-![](https://github.com/choojun/2018workshop_mlkl/blob/master/webimages/1_creditcard2_data.png)
+![](https://github.com/choojun/leakage/blob/master/webimages/1_creditcard2_data.png)
 
 2. The data summary, which can be found under the data tab, is as follows.
    * **card**: Dummy variable, 1 if application for credit card is accepted, 0 if not
@@ -43,21 +43,18 @@ Suppose that we should see the statistical information of dataset as follows.
     * Select the **RandomForest** leaf. 
 
 2. Wow... we are able to obtain an accuracy rate of 98% (after clicking on Start)! It is a rare case, as follows. 
-![](https://github.com/choojun/2018workshop_mlkl/blob/master/webimages/1_creditcard3_data.png)
+![](https://github.com/choojun/leakage/blob/master/webimages/1_creditcard3_data.png)
 
 ### Step 3: Inspecting leakage and re-executing the RF model
 1. Inspect the data closely to see if there is a target leakage. 
    * A few attributes look suspicious. As an example, does **expenditure** mean expenditure on this card or on cards used before application? Everyone with card == False had no **expenditures**, while only a few of those with card == True had no **expenditures**. It is not surprising that the RF model is able to produce a high accuracy rate. It seems to be a data leak scenario, where **expenditures** probably means **expenditures on the card they applied for.**.
    * Attributes **share**, **active** and **majorcards** are suspicious too!
 
-2. We run the RF model without leakage by excluding the above-mentioned attributes. Check those attributes at the **Preprocess** tab, and proceed by clicking **Remove** for excluding the selected attributes.
-![](https://github.com/choojun/2018workshop_mlkl/blob/master/webimages/1_creditcard4_data.png)
-
-Note that we should have a total of 8 attributes after removing the selected attributes, as follows.
-![](https://github.com/choojun/2018workshop_mlkl/blob/master/webimages/1_creditcard5_data.png)
+2. We run the RF model without leakage by excluding the above-mentioned attributes. Check those attributes at the **Preprocess** tab, and proceed by clicking **Remove** for excluding the selected attributes. Note that we should have a total of 8 attributes after removing the selected attributes.
+![](https://github.com/choojun/leakage/blob/master/webimages/1_creditcard4_data.png)
 
 3. Click on the Classify tab, and re-execute with the defined setting by clicking **Start**. Note that the attribute **card** should be used as the target class before executing the RF model.
-![](https://github.com/choojun/2018workshop_mlkl/blob/master/webimages/1_creditcard6_data.png)
+![](https://github.com/choojun/leakage/blob/master/webimages/1_creditcard6_data.png)
 
 As can be observed, the accuracy rate is a bit lower now. However, we can expect the model to be right about 82% when it is used for processing new applications. The leaky model would likely do worse than that (even in spite of its higher apparent score in cross-validation).
 
