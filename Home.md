@@ -4,6 +4,7 @@
 1. Knowledge is built into the system _a priori_.
 2. Once embedded, remains unchanged throughout the lifetime of the system.
 3. Implication: once individuals have achieved expert status, learning stops.
+4. Read more at [Wikipedia](https://en.wikipedia.org/wiki/Expert_system)
 
 ### What is Apprentice Systems
 1. Learn from _scratch_ and from _experience_.
