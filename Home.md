@@ -1,4 +1,14 @@
-## Information Leakage on Data with Machine Learning
+## Machine Learning and Data Leakage
+
+
+### What is Machine Learning?
+Machine learning (ML) addresses the question of how to build computers that improve automatically through experience. The adoption of data-intensive ML methods can be found throughout science, technology and commerce, leading to more evidence-based decision-making in our daily life, which is not limited to health care, manufacturing, education, financial modeling, policing, and marketing. ML is having a substantial effect on many areas of technology and science, see more examples of recent applied success stories as reported in the [_Science_](https://doi.org/10.1126/science.aaa8415) article.
+
+More specifically, ML is a computerized systems/models that are able to perform certain tasks with improved performance over time based on _experience_. ML algorithms acquire structural descriptions from examples, e.g. data, rules, etc. Structural descriptions represent patterns explicitly, which can be used 
+1. to predict an outcome in a new situation
+2. to understand and explain how a prediction is derived
+
+
 
 ### What is Expert Systems?
 1. Knowledge is built into the system _a priori_.
