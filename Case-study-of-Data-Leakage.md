@@ -5,7 +5,7 @@ Upon completion of this exercise, you will be able
 * to understand the concept of data pre-processing - feature selection, which reflects the data leakage scenario in data-based learning model
 
 ### Requirements:
-1. A computer installed with WEKA (Please refer to the setup details in Hands_on 0.1)
+1. A computer installed with [WEKA](https://www.cs.waikato.ac.nz/ml/weka/)
 2. Refer to some references, e.g.
    * Wikipedia:
       * [Data Preprocessing](https://en.wikipedia.org/wiki/Data_pre-processing) 
