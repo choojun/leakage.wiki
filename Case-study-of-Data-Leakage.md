@@ -1,4 +1,4 @@
-### Credit card applications
+### Credit card application
 
 Upon completion of this exercise, you will be able
 * to manipulate a data-set with a specific classifier, i.e. **RandomForest (RF)**, with WEKA
