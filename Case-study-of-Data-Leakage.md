@@ -7,7 +7,9 @@ Upon completion of this exercise, you will be able
 ### Requirements:
 1. A computer installed with WEKA (Please refer to the setup details in Hands_on 0.1)
 2. Refer to some references, e.g.
-   * [Wikipedia](https://en.wikipedia.org/wiki/Data_pre-processing and https://en.wikipedia.org/wiki/Data_preparation)
+   * Wikipedia
+      * [Data Preprocessing](https://en.wikipedia.org/wiki/Data_pre-processing) 
+      * [Data Preparation](https://en.wikipedia.org/wiki/Data_preparation)
    * Coursera at URLs:
       * [Pre-Processing Data](https://www.coursera.org/lecture/big-data-introduction/step-2-b-pre-processing-data-0RK1t)
       * [Importance of Data Preprocessing](https://www.coursera.org/lecture/data-genes-medicine/importance-of-data-preprocessing-0Qo23)
